@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Page</title>
+</head>
+<body>
+    <form action="./login.html">
+    <input type="text" placeholder="Enter name" name="name" required> <br>
+    <input type="email"placeholder="Enter email" name="email" required > <br>
+    <input type="password" placeholder="Enter password" name="password" required> 
+    <input type="confirmpassword"  placeholder="Enter confirm password" name="confirmpassword" required >
+    <div>
+        <input type="radio" id="gmale" value="male"name="gender" />
+        <label for="gmale">Male</label>
+        <input type="radio" id="gfemale" value="female"name="gender" />
+        <label for="gfemale">Female</label>
+    </div>
+    <div>
+        <option value="">Select your education</option>
+        <input type="checkbox" value="10th"/>10th <br>
+        <input type="checkbox" value="Inter"/>inter <br>
+        <input type="checkbox" value="Diploma"/>Diploma <br>
+        <input type="checkbox" value="Btech"/>Btech <br>
+    </div>
+    <div>
+        <select>
+            <option value="">Select Your City</option>
+            <option value="Hyderabad">Hyderabad</option>
+            <option value="Karimnagar">karimnagar</option>
+            <option value="vizag">Vizag</option>
+        </select>
+    </div>
+    <div>
+        <textarea placeholder="Enter address"></textarea>
+    </div>
+    <div>
+         <label for="">Profile pic</label>
+        <input type="file">
+    </div>
+     <div>
+        <label for="">Date Of Birth</label>
+        <input type="date"/>
+    </div>
+    <button>Submit</button>
+    </form>
+</body>
+</html>
